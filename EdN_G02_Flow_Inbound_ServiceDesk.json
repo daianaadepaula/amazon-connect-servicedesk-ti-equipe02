@@ -1,0 +1,1692 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "Habilitar o log",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -711.2,
+      "y": -5.6
+    },
+    "ActionMetadata": {
+      "Chat em PT_BR": {
+        "position": {
+          "x": 412,
+          "y": 247.2
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Chat em PT_BR-o1MoIht4BL"
+        ],
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "pt-BR"
+          },
+          "TextToSpeechEngine": {
+            "voiceProvider": "connect:agentic"
+          }
+        },
+        "overrideConsoleVoice": true,
+        "fragments": {
+          "SetContactData": "Chat em PT_BR-o1MoIht4BL"
+        },
+        "overrideLanguageAttribute": true
+      },
+      "Chat em PT_BR-o1MoIht4BL": {
+        "position": {
+          "x": 412,
+          "y": 247.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Voz em PT_BR": {
+        "position": {
+          "x": 405.6,
+          "y": 752
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Voz em PT_BR-Dy7RIE9svb"
+        ],
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "pt-BR"
+          },
+          "TextToSpeechEngine": {
+            "voiceProvider": "connect:agentic"
+          }
+        },
+        "overrideConsoleVoice": true,
+        "fragments": {
+          "SetContactData": "Voz em PT_BR-Dy7RIE9svb"
+        },
+        "overrideLanguageAttribute": true
+      },
+      "Voz em PT_BR-Dy7RIE9svb": {
+        "position": {
+          "x": 405.6,
+          "y": 752
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Atendimento IA Redes": {
+        "position": {
+          "x": 1905.6,
+          "y": 672.8
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Atendimento IA Redes-FDe9S0gcNo",
+          "Atendimento IA Redes-8BG8cZtKS8"
+        ],
+        "parameters": {
+          "WisdomAssistantArn": {
+            "useAIAgentDropdown": true,
+            "aiAgentName": "edn-g02-agente-carlos-chat",
+            "aiAgentVersionArn": "arn:aws:wisdom:us-west-2:311883575039:ai-agent/9eefced5-ac28-4110-8501-d122b90c63aa/58f57f2e-2b96-4ad0-9096-8ecb80e32e46:$LATEST"
+          }
+        },
+        "fragments": {
+          "SetContactData": "Atendimento IA Redes-FDe9S0gcNo"
+        },
+        "useAIAgentDropdown": true,
+        "aiAgentName": "edn-g02-agente-carlos-chat",
+        "aiAgentVersionArn": "arn:aws:wisdom:us-west-2:311883575039:ai-agent/9eefced5-ac28-4110-8501-d122b90c63aa/58f57f2e-2b96-4ad0-9096-8ecb80e32e46:$LATEST"
+      },
+      "Atendimento IA Redes-FDe9S0gcNo": {
+        "position": {
+          "x": 1905.6,
+          "y": 672.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Atendimento IA Redes-8BG8cZtKS8": {
+        "position": {
+          "x": 1905.6,
+          "y": 672.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexInitializationData": {
+            "InitialMessage": {
+              "useDynamic": true
+            }
+          },
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "producao",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "recomendacaoDaBaseDoConhecimento_carlos_santos"
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "x-amz-lex:q-in-connect:ai-agent-arn": false
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "recomendacaoDaBaseDoConhecimento_carlos_santos",
+        "lexV2BotAliasName": "producao",
+        "conditionMetadata": []
+      },
+      "Definir Nome do Colaborador": {
+        "position": {
+          "x": 3118.4,
+          "y": 360
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CustomerName": {
+              "useDynamic": true
+            },
+            "name": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CustomerName",
+          "name"
+        ]
+      },
+      "Buscar Perfil do Colaborador": {
+        "position": {
+          "x": 3599.2,
+          "y": 446.4
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "ProfileRequestData": {
+            "IdentifierName": {
+              "displayName": "Account"
+            },
+            "IdentifierValue": {
+              "useDynamic": true
+            }
+          }
+        },
+        "useDynamic": {
+          "IdentifierName": true,
+          "IdentifierValue": true
+        },
+        "customerProfilesAction": "GetCustomerProfile"
+      },
+      "Criar Perfil do Colaborador": {
+        "position": {
+          "x": 3896.8,
+          "y": 576.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "ProfileRequestData": {
+            "FirstName": {
+              "useDynamic": true
+            },
+            "AccountNumber": {
+              "useDynamic": true
+            }
+          }
+        },
+        "useDynamic": {
+          "FirstName": true,
+          "AccountNumber": true
+        },
+        "customerProfilesAction": "CreateCustomerProfile"
+      },
+      "Criar Chamado Reset Senha": {
+        "position": {
+          "x": 4221.6,
+          "y": 556
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "CaseTemplateId": {
+            "displayName": "EdN_G02_Template_Incidentes_TI_Carlos_Santos"
+          },
+          "CaseRequestFields": {
+            "d3530dfb-7447-449c-addb-776d245744ca": {
+              "displayName": "Alta"
+            },
+            "51c6e4d6-f7ef-4a2a-8285-12ea971bf99b": {
+              "displayName": "Segurança"
+            },
+            "status": {
+              "displayName": "Open"
+            },
+            "title": {
+              "useDynamic": true
+            }
+          }
+        },
+        "action": "createCaseAction",
+        "templateName": "EdN_G02_Template_Incidentes_TI_Carlos_Santos",
+        "requestFieldsOptions": {
+          "d3530dfb-7447-449c-addb-776d245744ca": "Alta",
+          "51c6e4d6-f7ef-4a2a-8285-12ea971bf99b": "Segurança",
+          "status": "Open"
+        },
+        "requiredFieldsOptions": []
+      },
+      "5f5d3ae1-04f0-4d8e-a6e8-d0f608db3fc0": {
+        "position": {
+          "x": 4977.6,
+          "y": 701.6
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "EdN_G02_Fila_Seguranca_Identidade"
+          }
+        },
+        "queue": {
+          "text": "EdN_G02_Fila_Seguranca_Identidade"
+        }
+      },
+      "Verificar_Identidade": {
+        "position": {
+          "x": 4564,
+          "y": 638.4
+        },
+        "isFriendlyName": true
+      },
+      "Mensagem Limite Tentativas": {
+        "position": {
+          "x": 2668,
+          "y": 1092.8
+        },
+        "isFriendlyName": true
+      },
+      "Verificar Status Validacao": {
+        "position": {
+          "x": 2535.2,
+          "y": 288
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "954b6101-5613-440f-b551-e7142508de5c",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "VALIDO"
+          }
+        ]
+      },
+      "Controle de Tentativas CPF": {
+        "position": {
+          "x": 2361.6,
+          "y": 996.8
+        },
+        "isFriendlyName": true
+      },
+      "Adicionar valor na variavel.": {
+        "position": {
+          "x": 1776.8,
+          "y": 143.2
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CpfColaborador": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CpfColaborador"
+        ]
+      },
+      "Coletar Novo CPF Lex": {
+        "position": {
+          "x": 1304.8,
+          "y": 942.4
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Producao",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "EdN_G02_LexBot_ServiceDesk_TI"
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "EdN_G02_LexBot_ServiceDesk_TI",
+        "lexV2BotAliasName": "Producao",
+        "conditionMetadata": [
+          {
+            "id": "3719879f-536b-4421-9593-e7326fbc497f",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "InformarCPF"
+          }
+        ]
+      },
+      "Habilitar o log": {
+        "position": {
+          "x": -558.4,
+          "y": -6.4
+        },
+        "isFriendlyName": true
+      },
+      "5d791d8c-61ab-427d-87bd-4991f743d513": {
+        "position": {
+          "x": 713.6,
+          "y": 644.8
+        }
+      },
+      "Verificar Canal": {
+        "position": {
+          "x": -312.8,
+          "y": 224.8
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "b64e7943-138b-466a-9106-7a818c391970",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CHAT"
+          },
+          {
+            "id": "dd755c20-079e-4779-aa47-46e365a8fcee",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "VOICE"
+          }
+        ]
+      },
+      "Habilitar Gravacao e Contact Lens chat.": {
+        "position": {
+          "x": 114.4,
+          "y": 146.4
+        },
+        "isFriendlyName": true
+      },
+      "Habilitar Gravacao e Contact Lens Voz": {
+        "position": {
+          "x": 99.2,
+          "y": 508
+        },
+        "isFriendlyName": true
+      },
+      "e9b095df-665e-408d-b6ee-1ceeb362b722": {
+        "position": {
+          "x": 5440.8,
+          "y": 794.4
+        }
+      },
+      "bc01a912-7ca6-43f0-ba38-d1649e4b99d2": {
+        "position": {
+          "x": 2487.2,
+          "y": 766.4
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "EdN_G02_Fila_Redes"
+          }
+        },
+        "queue": {
+          "text": "EdN_G02_Fila_Redes"
+        }
+      },
+      "Resposta de Fallback": {
+        "position": {
+          "x": 1894.4,
+          "y": -105.6
+        },
+        "isFriendlyName": true
+      },
+      "Controle de Tentativas": {
+        "position": {
+          "x": 1503.2,
+          "y": -192.8
+        },
+        "isFriendlyName": true
+      },
+      "Validar Identidade do Colaborador": {
+        "position": {
+          "x": 2145.6,
+          "y": 214.4
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "displayName": "ValidaIdentidadeServiceDesk_Carlos_Santos"
+          },
+          "LambdaInvocationAttributes": {
+            "CpfDigitos": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "CpfDigitos": true
+        }
+      },
+      "FalarHumano": {
+        "position": {
+          "x": 1686.4,
+          "y": 917.6
+        },
+        "isFriendlyName": true
+      },
+      "Salvar Dados PreChat": {
+        "position": {
+          "x": 950.4,
+          "y": 388
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Exibir Formulario PreChat": {
+        "position": {
+          "x": 702.4,
+          "y": 320
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "ViewResource": {
+            "Id": {
+              "displayName": "Formulario_PreChat_ServiceDesk_TI"
+            }
+          },
+          "InvocationTimeLimitSeconds": {
+            "unit": 1
+          }
+        }
+      },
+      "73c8089b-05b0-4d76-950e-e5519477cab7": {
+        "position": {
+          "x": 2235.2,
+          "y": 698.4
+        }
+      },
+      "dae2aade-35a9-41a1-a6f4-cae616bf76f8": {
+        "position": {
+          "x": 6024,
+          "y": 1098.4
+        }
+      },
+      "Definir Mensagem Inicial Rede": {
+        "position": {
+          "x": 1603.2,
+          "y": 601.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "d3ac394c-4eec-434a-b3a0-827da4842267": {
+        "position": {
+          "x": 4024,
+          "y": 1784.8
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "EdN_G02_Fila_Solicitação_de_Novo_Hardware"
+          }
+        },
+        "queue": {
+          "text": "EdN_G02_Fila_Solicitação_de_Novo_Hardware"
+        }
+      },
+      "Confirmar Abertura Chamado Hardware": {
+        "position": {
+          "x": 3429.6,
+          "y": 1902.4
+        },
+        "isFriendlyName": true
+      },
+      "Triagem IA - Lex Service Desk": {
+        "position": {
+          "x": 1206.4,
+          "y": 540.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Producao",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "EdN_G02_LexBot_ServiceDesk_TI"
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "EdN_G02_LexBot_ServiceDesk_TI",
+        "lexV2BotAliasName": "Producao",
+        "conditionMetadata": [
+          {
+            "id": "8756a2a3-e969-4972-990f-0a76fbb0b278",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "PasswordReset"
+          },
+          {
+            "id": "dbd30ac1-7506-4d1a-8b51-bf2ce64f926a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "NetworkIssue"
+          },
+          {
+            "id": "ad108dfc-1f9d-4cff-b6de-5ec73172e30a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "HardwareRequest"
+          },
+          {
+            "id": "53da07ec-ed3f-477d-877d-f53d6617beda",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "FalarComHumano"
+          },
+          {
+            "id": "03d9e774-4af2-4a41-907e-79ff61cc3862",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "FallbackIntent"
+          }
+        ]
+      },
+      "Salvar CaseId e ProfileId": {
+        "position": {
+          "x": 3065.6,
+          "y": 1756
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "CaseId": {
+              "useDynamic": true
+            },
+            "ProfileId": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "CaseId",
+          "ProfileId"
+        ]
+      },
+      "Criar Chamado Hardware": {
+        "position": {
+          "x": 2609.6,
+          "y": 1691.2
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "CaseTemplateId": {
+            "displayName": "EdN_G02_Template_Incidentes_TI_Carlos_Santos"
+          },
+          "CaseRequestFields": {
+            "d3530dfb-7447-449c-addb-776d245744ca": {
+              "displayName": "Média"
+            },
+            "51c6e4d6-f7ef-4a2a-8285-12ea971bf99b": {
+              "displayName": "Hardware"
+            },
+            "status": {
+              "displayName": "Open"
+            }
+          }
+        },
+        "action": "createCaseAction",
+        "templateName": "EdN_G02_Template_Incidentes_TI_Carlos_Santos",
+        "requestFieldsOptions": {
+          "d3530dfb-7447-449c-addb-776d245744ca": "Média",
+          "51c6e4d6-f7ef-4a2a-8285-12ea971bf99b": "Hardware",
+          "status": "Open"
+        },
+        "requiredFieldsOptions": []
+      },
+      "Buscar Perfil Hardware": {
+        "position": {
+          "x": 1524.8,
+          "y": 1224
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "ProfileRequestData": {
+            "IdentifierName": {
+              "displayName": "Account"
+            },
+            "IdentifierValue": {
+              "useDynamic": true
+            }
+          }
+        },
+        "useDynamic": {
+          "IdentifierName": true,
+          "IdentifierValue": true
+        },
+        "customerProfilesAction": "GetCustomerProfile"
+      },
+      "d5415706-535c-4ce8-950d-cdccb92a98ee": {
+        "position": {
+          "x": 2368,
+          "y": 1428
+        },
+        "parameters": {
+          "ProfileRequestData": {
+            "ProfileId": {
+              "useDynamic": true
+            },
+            "ContactId": {
+              "useDynamic": true
+            }
+          }
+        }
+      },
+      "Criar Perfil Hardware": {
+        "position": {
+          "x": 1992.8,
+          "y": 1458.4
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "ProfileRequestData": {
+            "FirstName": {
+              "useDynamic": true
+            },
+            "AccountNumber": {
+              "useDynamic": true
+            }
+          }
+        },
+        "useDynamic": {
+          "FirstName": true,
+          "AccountNumber": true
+        },
+        "customerProfilesAction": "CreateCustomerProfile"
+      }
+    },
+    "Annotations": [],
+    "name": "EdN_G02_Flow_Inbound_Carlos_Santos",
+    "description": "Fluxo de entrada omnichannel (Chat e Voz) do Service Desk de TI (Case 2 - Equipe 02). Realiza triagem com IA via Amazon Lex V2 (EdN_G02_LexBot_ServiceDesk) cobrindo as intenções PasswordReset (com validação de identidade e roteamento para fila de segurança), NetworkIssue (com análise via Contact Lens e fila de redes) e HardwareRequest (com integração ao Connect Cases). Inclui fallback de repetição, tratamento de erros e gravação para supervisão de TMA e FCR.",
+    "type": "contactFlow",
+    "status": "published",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "RAFAEL",
+        "TextToSpeechEngine": "connect:agentic"
+      },
+      "Identifier": "Chat em PT_BR",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "Chat em PT_BR-o1MoIht4BL",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LanguageCode": "pt-BR"
+      },
+      "Identifier": "Chat em PT_BR-o1MoIht4BL",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "Exibir Formulario PreChat",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "RAFAEL",
+        "TextToSpeechEngine": "connect:agentic"
+      },
+      "Identifier": "Voz em PT_BR",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "Voz em PT_BR-Dy7RIE9svb",
+        "Errors": [
+          {
+            "NextAction": "Triagem IA - Lex Service Desk",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LanguageCode": "pt-BR"
+      },
+      "Identifier": "Voz em PT_BR-Dy7RIE9svb",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "Triagem IA - Lex Service Desk",
+        "Errors": [
+          {
+            "NextAction": "Triagem IA - Lex Service Desk",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "arn:aws:wisdom:us-west-2:311883575039:assistant/9eefced5-ac28-4110-8501-d122b90c63aa"
+      },
+      "Identifier": "Atendimento IA Redes",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "Atendimento IA Redes-FDe9S0gcNo",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "Atendimento IA Redes-FDe9S0gcNo",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "Atendimento IA Redes-8BG8cZtKS8",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LexInitializationData": {
+          "InitialMessage": "$.Attributes.MensagemInicialRede"
+        },
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-west-2:311883575039:bot-alias/TJR39U79GV/1IGJ6UTHJJ"
+        },
+        "LexSessionAttributes": {
+          "x-amz-lex:q-in-connect:ai-agent-arn": "arn:aws:wisdom:us-west-2:311883575039:ai-agent/9eefced5-ac28-4110-8501-d122b90c63aa/58f57f2e-2b96-4ad0-9096-8ecb80e32e46:$LATEST"
+        }
+      },
+      "Identifier": "Atendimento IA Redes-8BG8cZtKS8",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+        "Errors": [
+          {
+            "NextAction": "73c8089b-05b0-4d76-950e-e5519477cab7",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CustomerName": "$.External.nomeColaborador",
+          "name": "$.External.nomeColaborador",
+          "TituloChamado": "[Segurança] Reset de Senha - $.External.nomeColaborador"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Definir Nome do Colaborador",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Buscar Perfil do Colaborador",
+        "Errors": [
+          {
+            "NextAction": "Buscar Perfil do Colaborador",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ProfileRequestData": {
+          "IdentifierName": "_account",
+          "IdentifierValue": "$.Attributes.CpfColaborador"
+        },
+        "ProfileResponseData": [
+          "FirstName",
+          "AccountNumber"
+        ]
+      },
+      "Identifier": "Buscar Perfil do Colaborador",
+      "Type": "GetCustomerProfile",
+      "Transitions": {
+        "NextAction": "Criar Chamado Reset Senha",
+        "Errors": [
+          {
+            "NextAction": "Criar Perfil do Colaborador",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Criar Perfil do Colaborador",
+            "ErrorType": "MultipleFoundError"
+          },
+          {
+            "NextAction": "Criar Perfil do Colaborador",
+            "ErrorType": "NoneFoundError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ProfileRequestData": {
+          "FirstName": "$.External.nomeColaborador",
+          "AccountNumber": "$.Attributes.CpfColaborador"
+        },
+        "ProfileResponseData": []
+      },
+      "Identifier": "Criar Perfil do Colaborador",
+      "Type": "CreateCustomerProfile",
+      "Transitions": {
+        "NextAction": "Criar Chamado Reset Senha",
+        "Errors": [
+          {
+            "NextAction": "Criar Chamado Reset Senha",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LinkContactToCase": "true",
+        "CaseTemplateId": "eafe2df6-7c46-48c7-a2f2-3d9645c2e66a",
+        "ContactToLink": "Current",
+        "CaseRequestFields": {
+          "d3530dfb-7447-449c-addb-776d245744ca": "Alta",
+          "51c6e4d6-f7ef-4a2a-8285-12ea971bf99b": "Segurança",
+          "status": "open",
+          "title": "$.Attributes.TituloChamado"
+        }
+      },
+      "Identifier": "Criar Chamado Reset Senha",
+      "Type": "CreateCase",
+      "Transitions": {
+        "NextAction": "Verificar_Identidade",
+        "Errors": [
+          {
+            "NextAction": "Verificar_Identidade",
+            "ErrorType": "ContactNotLinked"
+          },
+          {
+            "NextAction": "Verificar_Identidade",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:us-west-2:311883575039:instance/757e9217-1d01-4507-afd5-8e8cb9a7e3a0/queue/5f5cecfd-e9ea-4000-b47b-ac31ee68ae78"
+      },
+      "Identifier": "5f5d3ae1-04f0-4d8e-a6e8-d0f608db3fc0",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "e9b095df-665e-408d-b6ee-1ceeb362b722",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Identidade confirmada para $.External.nomeColaborador. Transferindo seu atendimento para a nossa equipe de Segurança da Informação."
+      },
+      "Identifier": "Verificar_Identidade",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "5f5d3ae1-04f0-4d8e-a6e8-d0f608db3fc0",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Número máximo de tentativas excedido. Por motivos de segurança, este atendimento será encerrado. Por favor, procure o suporte presencial ou contate seu gestor."
+      },
+      "Identifier": "Mensagem Limite Tentativas",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.statusValidacao"
+      },
+      "Identifier": "Verificar Status Validacao",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Controle de Tentativas CPF",
+        "Conditions": [
+          {
+            "NextAction": "Definir Nome do Colaborador",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "VALIDO"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Controle de Tentativas CPF",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "Controle de Tentativas CPF",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensagem Limite Tentativas",
+        "Conditions": [
+          {
+            "NextAction": "Coletar Novo CPF Lex",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensagem Limite Tentativas",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensagem Limite Tentativas",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CpfColaborador": "$.Lex.Slots.UltimoDigitosCPF"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Adicionar valor na variavel.",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Validar Identidade do Colaborador",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Dados corporativos não localizados. Por favor, digite novamente apenas os 4 primeiros dígitos do seu CPF.",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-west-2:311883575039:bot-alias/RVIYVYP23T/HI0HLXWVZT"
+        }
+      },
+      "Identifier": "Coletar Novo CPF Lex",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Controle de Tentativas CPF",
+        "Conditions": [
+          {
+            "NextAction": "Adicionar valor na variavel.",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "InformarCPF"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Controle de Tentativas CPF",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Controle de Tentativas CPF",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "Habilitar o log",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "Verificar Canal"
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Por favor, preencha seu nome e os 4 primeiros dígitos do seu CPF no formulário acima e clique em Iniciar para prosseguir."
+      },
+      "Identifier": "5d791d8c-61ab-427d-87bd-4991f743d513",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Exibir Formulario PreChat",
+        "Errors": [
+          {
+            "NextAction": "Exibir Formulario PreChat",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Channel"
+      },
+      "Identifier": "Verificar Canal",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Habilitar Gravacao e Contact Lens Voz",
+        "Conditions": [
+          {
+            "NextAction": "Habilitar Gravacao e Contact Lens chat.",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CHAT"
+              ]
+            }
+          },
+          {
+            "NextAction": "Habilitar Gravacao e Contact Lens Voz",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "VOICE"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Habilitar Gravacao e Contact Lens Voz",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ChatBehavior": {
+          "ChatAnalyticsBehavior": {
+            "Enabled": "True",
+            "AnalyticsLanguage": "pt-BR",
+            "AnalyticsModes": [
+              "ContactLens"
+            ],
+            "ConversationalAnalyticsRedactionConfiguration": {
+              "Enabled": "False"
+            },
+            "InFlightChatRedactionConfiguration": {
+              "Enabled": "False"
+            },
+            "SentimentConfiguration": {
+              "Enabled": "True"
+            }
+          }
+        }
+      },
+      "Identifier": "Habilitar Gravacao e Contact Lens chat.",
+      "Type": "UpdateContactRecordingAndAnalyticsBehavior",
+      "Transitions": {
+        "NextAction": "Chat em PT_BR",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Chat em PT_BR",
+            "ErrorType": "ChannelMismatch"
+          },
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "InFlightRedactionConfigurationFailed"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "VoiceBehavior": {
+          "VoiceRecordingBehavior": {
+            "RecordedParticipants": [
+              "Agent",
+              "Customer"
+            ],
+            "IVRRecordingBehavior": "Disabled"
+          },
+          "VoiceAnalyticsBehavior": {
+            "Enabled": "True",
+            "AnalyticsLanguage": "pt-BR",
+            "AnalyticsModes": [
+              "RealTime"
+            ],
+            "ConversationalAnalyticsRedactionConfiguration": {
+              "Enabled": "False"
+            },
+            "SentimentConfiguration": {
+              "Enabled": "True"
+            }
+          }
+        }
+      },
+      "Identifier": "Habilitar Gravacao e Contact Lens Voz",
+      "Type": "UpdateContactRecordingAndAnalyticsBehavior",
+      "Transitions": {
+        "NextAction": "Voz em PT_BR",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Voz em PT_BR",
+            "ErrorType": "ChannelMismatch"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "e9b095df-665e-408d-b6ee-1ceeb362b722",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:us-west-2:311883575039:instance/757e9217-1d01-4507-afd5-8e8cb9a7e3a0/queue/78e20fa7-5bff-4065-b45a-bf4697cd8950"
+      },
+      "Identifier": "bc01a912-7ca6-43f0-ba38-d1649e4b99d2",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "e9b095df-665e-408d-b6ee-1ceeb362b722",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Desculpe, não consegui entender o que você precisa. Por favor, tente falar de outra forma, como: redefinir senha, problema de rede ou solicitar equipamento."
+      },
+      "Identifier": "Resposta de Fallback",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Triagem IA - Lex Service Desk",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "1"
+      },
+      "Identifier": "Controle de Tentativas",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+        "Conditions": [
+          {
+            "NextAction": "Resposta de Fallback",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "arn:aws:lambda:us-west-2:311883575039:function:ValidaIdentidadeServiceDesk_Carlos_Santos",
+        "InvocationTimeLimitSeconds": "8",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "CpfDigitos": "$.Attributes.CpfColaborador"
+        },
+        "ResponseValidation": {
+          "ResponseType": "STRING_MAP"
+        }
+      },
+      "Identifier": "Validar Identidade do Colaborador",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "Verificar Status Validacao",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Compreendo. Estou transferindo seu atendimento para um de nossos analistas de TI. Por favor, aguarde um instante."
+      },
+      "Identifier": "FalarHumano",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "d3ac394c-4eec-434a-b3a0-827da4842267",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CpfColaborador": "$.Views.ViewResultData.CpfColaborador",
+          "nomeColaborador": "$.Views.ViewResultData.nomeColaborador",
+          "CustomerName": "$.Views.ViewResultData.nomeColaborador"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Salvar Dados PreChat",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Triagem IA - Lex Service Desk",
+        "Errors": [
+          {
+            "NextAction": "Triagem IA - Lex Service Desk",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ViewResource": {
+          "Id": "arn:aws:connect:us-west-2:311883575039:instance/757e9217-1d01-4507-afd5-8e8cb9a7e3a0/view/61c28d4b-d51a-4fba-9c9e-a94f57f0ffc3:$LATEST",
+          "Version": "Latest"
+        },
+        "InvocationTimeLimitSeconds": "120"
+      },
+      "Identifier": "Exibir Formulario PreChat",
+      "Type": "ShowView",
+      "Transitions": {
+        "NextAction": "Triagem IA - Lex Service Desk",
+        "Conditions": [
+          {
+            "NextAction": "Salvar Dados PreChat",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ActionSelected"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "5d791d8c-61ab-427d-87bd-4991f743d513",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Triagem IA - Lex Service Desk",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Triagem IA - Lex Service Desk",
+            "ErrorType": "TimeLimitExceeded"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Registrando sua solicitação de rede..."
+      },
+      "Identifier": "73c8089b-05b0-4d76-950e-e5519477cab7",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "bc01a912-7ca6-43f0-ba38-d1649e4b99d2",
+        "Errors": [
+          {
+            "NextAction": "bc01a912-7ca6-43f0-ba38-d1649e4b99d2",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "MensagemInicialRede": "Meu nome é $.Attributes.nomeColaborador e estou sem acesso à internet. Me passe os passos iniciais de troubleshooting."
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Definir Mensagem Inicial Rede",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Atendimento IA Redes",
+        "Errors": [
+          {
+            "NextAction": "Atendimento IA Redes",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:us-west-2:311883575039:instance/757e9217-1d01-4507-afd5-8e8cb9a7e3a0/queue/932308c1-c6c1-465a-9b3c-2c4565f9f8e5"
+      },
+      "Identifier": "d3ac394c-4eec-434a-b3a0-827da4842267",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "e9b095df-665e-408d-b6ee-1ceeb362b722",
+        "Errors": [
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "$.Attributes.nomeColaborador, sua solicitação de equipamento foi registrada com sucesso no sistema sob prioridade média. Estamos transferindo seu atendimento para a nossa equipe de TI."
+      },
+      "Identifier": "Confirmar Abertura Chamado Hardware",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "d3ac394c-4eec-434a-b3a0-827da4842267",
+        "Errors": [
+          {
+            "NextAction": "d3ac394c-4eec-434a-b3a0-827da4842267",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Olá! Bem-vindo ao Service Desk de TI. Como posso te ajudar hoje? Você pode solicitar reset de senha, relatar problemas de conexão de rede ou pedir um novo equipamento.",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:us-west-2:311883575039:bot-alias/RVIYVYP23T/HI0HLXWVZT"
+        }
+      },
+      "Identifier": "Triagem IA - Lex Service Desk",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+        "Conditions": [
+          {
+            "NextAction": "Validar Identidade do Colaborador",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "PasswordReset"
+              ]
+            }
+          },
+          {
+            "NextAction": "Definir Mensagem Inicial Rede",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "NetworkIssue"
+              ]
+            }
+          },
+          {
+            "NextAction": "Buscar Perfil Hardware",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "HardwareRequest"
+              ]
+            }
+          },
+          {
+            "NextAction": "FalarHumano",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "FalarComHumano"
+              ]
+            }
+          },
+          {
+            "NextAction": "Controle de Tentativas",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "FallbackIntent"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Controle de Tentativas",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "CaseId": "$.Case.case_id",
+          "ProfileId": "$.Customer.ProfileId",
+          "Intent": "Solicitação de Hardware (na trilha de Hardware) ",
+          "TituloChamado": "[Hardware] Solicitação de Novo Equipamento - $.Attributes.nomeColaborador"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Salvar CaseId e ProfileId",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Confirmar Abertura Chamado Hardware",
+        "Errors": [
+          {
+            "NextAction": "Confirmar Abertura Chamado Hardware",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LinkContactToCase": "true",
+        "CaseTemplateId": "eafe2df6-7c46-48c7-a2f2-3d9645c2e66a",
+        "ContactToLink": "Current",
+        "CaseRequestFields": {
+          "d3530dfb-7447-449c-addb-776d245744ca": "Média",
+          "51c6e4d6-f7ef-4a2a-8285-12ea971bf99b": "Hardware",
+          "status": "open",
+          "title": "[Hardware] Solicitação de Novo Equipamento - $.Attributes.nomeColaborador"
+        }
+      },
+      "Identifier": "Criar Chamado Hardware",
+      "Type": "CreateCase",
+      "Transitions": {
+        "NextAction": "Salvar CaseId e ProfileId",
+        "Errors": [
+          {
+            "NextAction": "Confirmar Abertura Chamado Hardware",
+            "ErrorType": "ContactNotLinked"
+          },
+          {
+            "NextAction": "dae2aade-35a9-41a1-a6f4-cae616bf76f8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ProfileRequestData": {
+          "IdentifierName": "_account",
+          "IdentifierValue": "$.Attributes.CpfColaborador"
+        },
+        "ProfileResponseData": [
+          "FirstName",
+          "AccountNumber"
+        ]
+      },
+      "Identifier": "Buscar Perfil Hardware",
+      "Type": "GetCustomerProfile",
+      "Transitions": {
+        "NextAction": "d5415706-535c-4ce8-950d-cdccb92a98ee",
+        "Errors": [
+          {
+            "NextAction": "Criar Perfil Hardware",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Criar Perfil Hardware",
+            "ErrorType": "MultipleFoundError"
+          },
+          {
+            "NextAction": "Criar Perfil Hardware",
+            "ErrorType": "NoneFoundError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ProfileRequestData": {
+          "ProfileId": "$.Customer.ProfileId",
+          "ContactId": "$.ContactId"
+        }
+      },
+      "Identifier": "d5415706-535c-4ce8-950d-cdccb92a98ee",
+      "Type": "AssociateContactToCustomerProfile",
+      "Transitions": {
+        "NextAction": "Criar Chamado Hardware",
+        "Errors": [
+          {
+            "NextAction": "Criar Chamado Hardware",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ProfileRequestData": {
+          "FirstName": "$.Attributes.nomeColaborador",
+          "AccountNumber": "$.Attributes.CpfColaborador"
+        },
+        "ProfileResponseData": []
+      },
+      "Identifier": "Criar Perfil Hardware",
+      "Type": "CreateCustomerProfile",
+      "Transitions": {
+        "NextAction": "d5415706-535c-4ce8-950d-cdccb92a98ee",
+        "Errors": [
+          {
+            "NextAction": "d5415706-535c-4ce8-950d-cdccb92a98ee",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}

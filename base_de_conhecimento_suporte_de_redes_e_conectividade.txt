@@ -1,0 +1,58 @@
+MANUAL DE PROCEDIMENTOS - SERVICE DESK INTERNO DE TI (SUPORTE DE REDES E CONECTIVIDADE)
+Versao: 2.0 | Categoria: NetworkIssue | Escopo: Atendimento Primeiro Nivel (FCR)
+
+================================================================================
+1. SEM ACESSO A INTERNET OU REDE LOCAL (CABO / WI-FI)
+================================================================================
+Sintomas comuns: "Estou sem internet", "Nao consigo acessar sites internos ou externos", "Rede desconectada", "Triangulo amarelo no icone de rede".
+
+Passo 1 - Verificacao Fisica e de Conexao:
+- Caso esteja no escritorio usando cabo de rede, verifique se o cabo esta bem encaixado no computador e no ponto de rede da mesa, e se a luz da placa de rede esta piscando.
+- Caso esteja usando Wi-Fi, confirme se o modo aviao esta desativado e se o computador esta conectado a rede corporativa oficial ("UnitedCom-Corp"), evitando redes de visitantes ("UnitedCom-Guest").
+
+Passo 2 - Reiniciar Adaptador de Rede:
+- Desative o Wi-Fi do computador, aguarde 10 segundos e ative novamente.
+- Se estiver em home office, reinicie o modem/roteador da sua residencia (desligue da tomada por 30 segundos e ligue novamente).
+
+Passo 3 - Limpeza de Cache DNS e Renovacao de IP (Windows):
+- Clique no menu Iniciar, digite "cmd", clique com o botao direito em "Prompt de Comando" e selecione "Executar como administrador".
+- Digite o comando: ipconfig /flushdns e pressione Enter.
+- Em seguida, digite: ipconfig /release e pressione Enter.
+- Por fim, digite: ipconfig /renew e pressione Enter.
+- Feche a janela e teste o acesso ao navegador novamente.
+
+================================================================================
+2. PROBLEMAS DE CONEXAO COM A VPN CORPORATIVA
+================================================================================
+Sintomas comuns: "VPN nao conecta", "Erro de autenticacao na VPN", "VPN cai toda hora", "Nao consigo acessar sistemas internos de casa".
+
+Passo 1 - Validacao de Internet Base:
+- Antes de abrir a VPN, teste abrir um site publico no navegador (por exemplo, www.google.com). A VPN nao funciona se a internet local estiver sem sinal.
+
+Passo 2 - Reiniciar o Cliente VPN (GlobalProtect / FortiClient / Cisco AnyConnect):
+- Clique com o botao direito no icone da VPN na barra de tarefas (perto do relogio) e clique em "Sair" ou "Encerrar".
+- Aguarde 10 segundos, abra o aplicativo da VPN novamente pelo menu Iniciar e clique em "Conectar".
+
+Passo 3 - Validacao de Credenciais e MFA (Autenticador):
+- Utilize seu e-mail corporativo completo e a mesma senha de login do computador.
+- Ao solicitar a autenticacao em dois fatores (MFA), aprove a notificacao no aplicativo autenticador do celular dentro de 30 segundos.
+- Caso sua senha tenha expirado recentemente, sera necessario realizar o reset de senha antes de conectar na VPN.
+
+================================================================================
+3. LENTIDAO NA REDE OU QUEDAS FREQUENTES NO WI-FI
+================================================================================
+Sintomas comuns: "Internet muito lenta", "Chamadas no Teams travando", "Sinal fraco".
+
+Procedimento:
+- Feche downloads pesados, sincronizacoes grandes do OneDrive ou abas de streaming em segundo plano.
+- Se estiver no Wi-Fi domestico, aproxime-se do roteador ou conecte-se a rede de frequencia 5GHz (geralmente identificada com "5G" no nome da rede), que oferece maior velocidade e menos interferencia que a rede 2.4GHz.
+- Reinicie o computador caso ele esteja ligado ha mais de 5 dias sem reinicializacao, para limpar processos de rede travados.
+
+================================================================================
+4. CRITERIOS DE ESCALONAMENTO PARA A FILA DE REDES (ATENDIMENTO HUMANO)
+================================================================================
+Transfira imediatamente para a fila especializada de Redes (EdN_G02_Fila_Redes) quando:
+- O colaborador ja executou todos os passos de verificacao de Wi-Fi, limpeza de DNS (ipconfig /flushdns) e reinicio da VPN, e o problema persiste.
+- Houver falha generalizada em um andar inteiro do escritorio ou indisponibilidade de servidores internos/links dedicados.
+- O computador exibir erro de certificado digital ou bloqueio de firewall corporativo.
+- O colaborador solicitar explicitamente falar com um analista humano.
